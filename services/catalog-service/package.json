@@ -1,0 +1,12 @@
+{
+  "name": "catalog-service",
+  "version": "1.0.0",
+  "description": "Catalog microservice - single product detail page",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mysql2": "^3.10.0",
+    "cors": "^2.8.5"
+  }
+}
